@@ -1,0 +1,134 @@
+# Ana sayfa: giriş, araştırma konuları ve haberler.
+lede:
+  en: We study how people and robots can work side by side. Our systems show a person what the robot is about to do, and check the robot's program before it runs.
+  tr: İnsanların ve robotların yan yana nasıl çalışabileceğini araştırıyoruz. Geliştirdiğimiz sistemler robotun birazdan ne yapacağını insana gösterir ve robotun programını çalışmadan önce denetler.
+hero_caption:
+  en: Seen through a HoloLens 2. The red volume is the safety zone around a UR10 arm, drawn in augmented reality. University of Sheffield, 2022.
+  tr: HoloLens 2 gözlüğünden görünüş. Kırmızı hacim, UR10 kolunun çevresindeki güvenlik bölgesidir ve artırılmış gerçeklikle çizilmiştir. Sheffield Üniversitesi, 2022.
+hero_alt:
+  en: A robot arm in a laboratory with a translucent red safety volume drawn around it
+  tr: Laboratuvarda bir robot kol ve çevresine çizilmiş yarı saydam kırmızı güvenlik hacmi
+
+research:
+  - id: live-hologram
+    media: video
+    video: gofa-hologram.mp4
+    image: gofa-hologram.jpg
+    size: [1080, 648]
+    alt:
+      en: A real robot arm on the left and its white hologram on the right, moving together
+      tr: Solda gerçek robot kol, sağda onunla birlikte hareket eden beyaz hologramı
+    title: {en: A hologram that moves with the robot, tr: Robotla birlikte hareket eden hologram}
+    body:
+      en: The headset receives the joint angles of a real ABB GoFa arm over the network and moves its hologram in the same way. A person wearing the headset sees the real arm and its hologram side by side.
+      tr: Gözlük, gerçek bir ABB GoFa kolunun eklem açılarını ağ üzerinden alır ve hologramı aynı şekilde hareket ettirir. Gözlüğü takan kişi gerçek kolu ve hologramını yan yana görür.
+    caption:
+      en: Seen through a HoloLens 2. The real arm is on the left. Atölye 1886, Mersin Chamber of Commerce and Industry, December 2026.
+      tr: HoloLens 2 gözlüğünden görünüş. Gerçek kol solda. Atölye 1886, Mersin Ticaret ve Sanayi Odası, Aralık 2026.
+    publications: []
+  - id: safety-zones
+    media: zones
+    title: {en: Augmented reality for safe human-robot collaboration, tr: Güvenli insan-robot iş birliği için artırılmış gerçeklik}
+    body:
+      en: Industrial arms usually stand behind a cage because nobody nearby can see where the danger begins. We draw the safety zone in an AR headset and test different zone shapes with users on virtual and physical arms.
+      tr: Endüstriyel kollar çoğunlukla kafes arkasında çalışır, çünkü tehlikenin nerede başladığı dışarıdan görülmez. Güvenlik bölgesini AR gözlüğünde çiziyor, farklı bölge biçimlerini sanal ve gerçek kollarda kullanıcılarla deniyoruz.
+    caption:
+      en: Three zone designs from our CGVC 2022 paper. A box, a larger box, and sections that follow the arm.
+      tr: CGVC 2022 makalemizdeki üç bölge tasarımı. Bir kutu, daha büyük bir kutu ve kolu izleyen parçalı bölge.
+    publications: [computers2023, hri2023, cgvc2022]
+  - id: robot-code
+    media: code
+    title: {en: Checking robot programs written by AI, tr: Yapay zekânın yazdığı robot programlarını denetlemek}
+    body:
+      en: Language models can now write programs for industrial robots, and a wrong line can move a real arm. With NTNU we built an open-source tool that checks such programs against safety and security rules before they run.
+      tr: Dil modelleri artık endüstriyel robotlar için program yazabiliyor ve yanlış bir satır gerçek bir kolu hareket ettirebilir. NTNU ile birlikte, bu programları çalışmadan önce emniyet ve güvenlik kurallarına göre denetleyen açık kaynaklı bir araç geliştirdik.
+    publications: [access2026]
+    project: fact
+  - id: digital-twins
+    media: image
+    image: assistive-twin.jpg
+    size: [1040, 850]
+    alt:
+      en: Digital twin showing a seated avatar, a Franka robot arm and green boxes around the head and the gripper
+      tr: Oturan bir avatarı, Franka robot kolunu ve baş ile tutucu çevresindeki yeşil kutuları gösteren dijital ikiz
+    title: {en: Digital twins for assistive robots, tr: Yardımcı robotlar için dijital ikizler}
+    body:
+      en: A robot that helps someone get dressed has to touch them. Our digital twin shows the person and the robot live, with protective boxes and the planned path. We tested it in a user study.
+      tr: Bir insanın giyinmesine yardım eden robot ona dokunmak zorundadır. Dijital ikizimiz kişiyi ve robotu canlı olarak, koruyucu kutular ve planlanan yolla birlikte gösterir. İkizi bir kullanıcı çalışmasında denedik.
+    caption:
+      en: The twin during a dressing task, from our ACM THRI paper.
+      tr: Giydirme görevi sırasında dijital ikiz, ACM THRI makalemizden.
+    publications: [thri2026]
+  - id: surgical-vr
+    media: video
+    video: vr-peg-transfer.mp4
+    image: vr-peg-transfer.jpg
+    size: [960, 576]
+    alt:
+      en: Simulated surgical instruments moving rings between pegs in virtual reality
+      tr: Sanal gerçeklikte halkaları çubuklar arasında taşıyan benzetim cerrahi aletler
+    title: {en: Virtual reality for robotic surgery training, tr: Robotik cerrahi eğitimi için sanal gerçeklik}
+    body:
+      en: Training consoles for surgical robots are scarce. We built a digital twin of the da Vinci Research Kit that a trainee drives from a Meta Quest 3. We work on it with robotic urologists at Çukurova University and Antalya Training and Research Hospital.
+      tr: Cerrahi robotların eğitim konsollarına erişmek zordur. da Vinci Research Kit'in dijital ikizini kurduk. Eğitim alan kişi bu ikizi Meta Quest 3 gözlüğüyle kullanır. Bu çalışmayı Çukurova Üniversitesi ve Antalya Eğitim ve Araştırma Hastanesi'ndeki robotik ürologlarla yürütüyoruz.
+    caption:
+      en: Peg transfer, a standard training task, in our simulator.
+      tr: Standart bir eğitim görevi olan halka taşıma, benzetim ortamımızda.
+    publications: []
+  - id: inclusive-vr
+    media: image
+    image: vr-autism.jpg
+    size: [1200, 630]
+    alt:
+      en: Virtual reality scene with blue cards labelled butterfly, cocoon, caterpillar and egg
+      tr: Üzerinde kelebek, koza, tırtıl ve yumurta yazan mavi kartların bulunduğu sanal gerçeklik sahnesi
+    title: {en: Virtual reality for inclusive education, tr: Kapsayıcı eğitim için sanal gerçeklik}
+    body:
+      en: In the Erasmus+ project EmpowerAble we wrote five Meta Quest 3 applications in which children with autism learn school subjects while they move. The applications are on the Meta Store and were piloted by the partners.
+      tr: Erasmus+ projesi EmpowerAble'da, otizmli çocukların okul konularını hareket ederek öğrendiği beş Meta Quest 3 uygulaması yazdık. Uygulamalar Meta Store'da yayında ve ortaklar tarafından denendi.
+    caption:
+      en: Putting the life cycle of a butterfly in order.
+      tr: Kelebeğin yaşam döngüsünü sıraya koyma.
+    publications: []
+    project: vr4autism
+
+selected: [access2026, thri2026, computers2023, cgvc2022]
+
+partners:
+  en: Our projects are funded by Horizon Europe (ENFIELD), Erasmus+ and the Scientific Research Projects unit of Çukurova University. We work with the University of Sheffield and its Advanced Manufacturing Research Centre (AMRC), NTNU in Gjøvik, Antalya Training and Research Hospital, and the EmpowerAble partners in Lithuania, Latvia and North Macedonia.
+  tr: Projelerimiz Horizon Europe (ENFIELD), Erasmus+ ve Çukurova Üniversitesi Bilimsel Araştırma Projeleri birimi tarafından destekleniyor. Sheffield Üniversitesi ve ona bağlı İleri İmalat Araştırma Merkezi (AMRC), NTNU Gjøvik, Antalya Eğitim ve Araştırma Hastanesi ve EmpowerAble'ın Litvanya, Letonya ve Kuzey Makedonya'daki ortaklarıyla çalışıyoruz.
+
+# Haberler yeniden eskiye sıralı yazılır.
+news:
+  - date: {en: December 2026, tr: Aralık 2026}
+    text:
+      en: Our paper with NTNU on the code security of LLM-generated robot programs is out in IEEE Access.
+      tr: Dil modellerinin ürettiği robot programlarının kod güvenliği üzerine NTNU ile yazdığımız makale IEEE Access'te yayımlandı.
+    url: https://doi.org/10.1109/ACCESS.2026.3763808
+  - date: {en: November 2026, tr: Kasım 2026}
+    text:
+      en: A paper on online reinforcement learning for vision-language-action policies is presented at a CoRL 2026 workshop in Austin.
+      tr: Görü-dil-eylem politikalarının çevrim içi pekiştirmeli öğrenmesi üzerine makalemiz Austin'deki CoRL 2026 çalıştayında yer aldı.
+    url: https://arxiv.org/abs/2609.28838
+  - date: {en: November 2026, tr: Kasım 2026}
+    text:
+      en: Yunus Emre Çogurcu joins the COST Action VirTUE on virtual worlds, in working groups 2 and 5.
+      tr: Yunus Emre Çogurcu, sanal dünyalar üzerine COST Aksiyonu VirTUE'nin 2. ve 5. çalışma gruplarına katıldı.
+    url: https://www.cost.eu/actions/CA25117/
+  - date: {en: TEKNOFEST 2026, tr: TEKNOFEST 2026}
+    text:
+      en: The Robotaksi team we advise finishes second with its self-driving passenger car.
+      tr: Danışmanlığını yaptığımız Robotaksi takımı, otonom binek aracıyla ikinci oldu.
+  - date: {en: June 2026, tr: Haziran 2026}
+    text:
+      en: Yunus Emre Çogurcu starts a research visit at NTNU in Gjøvik, Norway, within the Horizon Europe project ENFIELD.
+      tr: Yunus Emre Çogurcu, Horizon Europe projesi ENFIELD kapsamında Norveç'teki NTNU Gjøvik'te araştırma ziyaretine başladı.
+  - date: {en: April 2026, tr: Nisan 2026}
+    text:
+      en: Our study of digital twins in robot-assisted dressing appears in ACM Transactions on Human-Robot Interaction.
+      tr: Robot destekli giydirmede dijital ikizler üzerine çalışmamız ACM Transactions on Human-Robot Interaction dergisinde yayımlandı.
+    url: https://doi.org/10.1145/3805805
+  - date: {en: March 2026, tr: Mart 2026}
+    text:
+      en: A 30-month project on robot arms coordinated by language models begins, with the University of Sheffield AMRC.
+      tr: Dil modelleriyle yönetilen robot kolları üzerine 30 aylık projemiz Sheffield Üniversitesi AMRC ile birlikte başladı.

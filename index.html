@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hybrid Reality and Robotics Research Lab</title>
+<meta name="description" content="We study how people and robots can work side by side. Our systems show a person what the robot is about to do, and check the robot&#39;s program before it runs.">
+<link rel="alternate" hreflang="en" href="https://dryuemco.github.io/">
+<link rel="alternate" hreflang="tr" href="https://dryuemco.github.io/tr/">
+<meta property="og:title" content="Hybrid Reality and Robotics Research Lab">
+<meta property="og:description" content="We study how people and robots can work side by side. Our systems show a person what the robot is about to do, and check the robot&#39;s program before it runs.">
+<meta property="og:image" content="https://dryuemco.github.io/assets/img/hero-safety-zone.jpg">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/assets/fonts/schibsted-grotesk-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/site.css">
+<script src="/assets/js/site.js" defer></script>
+</head>
+<body class="p-home">
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <div class="wrap top-row">
+    <a class="mark" href="/"><b>Hybrid Reality and Robotics Research Lab</b><span>Çukurova University</span></a>
+    <nav aria-label="Main">
+      <ul>
+        <li><a href="/" aria-current="page">Research</a></li>
+        <li><a href="/projects/">Projects</a></li>
+        <li><a href="/publications/">Publications</a></li>
+        <li><a href="/student-work/">Student work</a></li>
+        <li><a href="/teaching/">Teaching</a></li>
+        <li><a href="/people/">People</a></li>
+        <li><a href="/contact/">Contact</a></li>
+        <li class="lang"><a href="/tr/" hreflang="tr" lang="tr">Türkçe</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+<main id="main">
+<section class="hero">
+  <div class="clip">
+  <video muted loop playsinline autoplay preload="metadata" poster="/assets/img/hero-safety-zone.jpg" width="1600" height="900" aria-label="A robot arm in a laboratory with a translucent red safety volume drawn around it">
+    <source src="/assets/video/hero-safety-zone.mp4" type="video/mp4">
+  </video>
+  <button class="clip-btn" type="button" data-pause="Pause video" data-play="Play video" aria-label="Pause video"><span aria-hidden="true"></span></button>
+</div>
+  <div class="wrap hero-in">
+    <div class="panel">
+      <h1>Hybrid Reality and Robotics Research Lab</h1>
+      <p>We study how people and robots can work side by side. Our systems show a person what the robot is about to do, and check the robot&#39;s program before it runs.</p>
+    </div>
+  </div>
+</section>
+<p class="wrap hero-cap">Seen through a HoloLens 2. The red volume is the safety zone around a UR10 arm, drawn in augmented reality. University of Sheffield, 2022.</p>
+
+<div class="wrap themes">
+<section class="theme theme-video" id="live-hologram">
+  <figure>
+    <div class="clip">
+  <video muted loop playsinline autoplay preload="metadata" poster="/assets/img/gofa-hologram.jpg" width="1080" height="648" aria-label="A real robot arm on the left and its white hologram on the right, moving together">
+    <source src="/assets/video/gofa-hologram.mp4" type="video/mp4">
+  </video>
+  <button class="clip-btn" type="button" data-pause="Pause video" data-play="Play video" aria-label="Pause video"><span aria-hidden="true"></span></button>
+</div>
+    <figcaption>Seen through a HoloLens 2. The real arm is on the left. Atölye 1886, Mersin Chamber of Commerce and Industry, December 2026.</figcaption>
+  </figure>
+  <div class="theme-t">
+    <h2>A hologram that moves with the robot</h2>
+    <p>The headset receives the joint angles of a real ABB GoFa arm over the network and moves its hologram in the same way. A person wearing the headset sees the real arm and its hologram side by side.</p>
+  </div>
+</section>
+<section class="theme theme-zones" id="safety-zones">
+  <figure>
+    <div class="trio">
+      <img src="/assets/img/zone-box-small.jpg" alt="" width="900" height="578">
+      <img src="/assets/img/zone-box-large.jpg" alt="" width="900" height="578">
+      <img src="/assets/img/zone-sections.jpg" alt="" width="900" height="578">
+    </div>
+    <figcaption>Three zone designs from our CGVC 2022 paper. A box, a larger box, and sections that follow the arm.</figcaption>
+  </figure>
+  <div class="theme-t">
+    <h2>Augmented reality for safe human-robot collaboration</h2>
+    <p>Industrial arms usually stand behind a cage because nobody nearby can see where the danger begins. We draw the safety zone in an AR headset and test different zone shapes with users on virtual and physical arms.</p>
+    <ul class="refs">
+      <li><a href="https://doi.org/10.3390/computers12040075">A Comparative Study of Safety Zone Visualisations for Virtual and Physical Robot Arms Using Augmented Reality</a>, 2023</li>
+      <li><a href="https://doi.org/10.1145/3568294.3580106">Augmented Reality Safety Zone Configurations in Human-Robot Collaboration: A User Study</a>, 2023</li>
+      <li><a href="https://doi.org/10.2312/cgvc.20221177">Augmented Reality for Safety Zones in Human-Robot Collaboration</a>, 2022</li>
+    </ul>
+  </div>
+</section>
+<section class="theme theme-code flip" id="robot-code">
+  <figure>
+    <div class="codefig" role="img" aria-label="Illustrative example. A checker reads the program before it reaches the arm and flags what is missing or out of range.">
+<pre><code><span class="ln"><i>1</i>def place_part():</span>
+<span class="ln bad"><i>2</i>  movej(home, a=1.2, v=0.5)</span><span class="flag">no set_tcp() before the first move</span><span class="ln"><i>3</i>  movel(above_tray, a=0.5, v=0.2)</span>
+<span class="ln bad"><i>4</i>  movel(tray, a=1.2, v=0.9)</span><span class="flag">0.9 m/s is above the 0.25 m/s cap</span><span class="ln"><i>5</i>  set_digital_out(0, False)</span>
+<span class="ln"><i>6</i>end</span></code></pre>
+</div>
+    <figcaption>Illustrative example. A checker reads the program before it reaches the arm and flags what is missing or out of range.</figcaption>
+  </figure>
+  <div class="theme-t">
+    <h2>Checking robot programs written by AI</h2>
+    <p>Language models can now write programs for industrial robots, and a wrong line can move a real arm. With NTNU we built an open-source tool that checks such programs against safety and security rules before they run.</p>
+    <ul class="refs">
+      <li><a href="https://doi.org/10.1109/ACCESS.2026.3763808">Evaluating the Code Security of Open-Weight LLM-Generated Industrial Robot Programs</a>, 2026</li>
+      <li><a href="/projects/#fact">Adversarial testing of LLM-generated robot code (FACT)</a></li>
+    </ul>
+  </div>
+</section>
+<section class="theme theme-image" id="digital-twins">
+  <figure>
+    <img src="/assets/img/assistive-twin.jpg" alt="Digital twin showing a seated avatar, a Franka robot arm and green boxes around the head and the gripper" width="1040" height="850" loading="lazy">
+    <figcaption>The twin during a dressing task, from our ACM THRI paper.</figcaption>
+  </figure>
+  <div class="theme-t">
+    <h2>Digital twins for assistive robots</h2>
+    <p>A robot that helps someone get dressed has to touch them. Our digital twin shows the person and the robot live, with protective boxes and the planned path. We tested it in a user study.</p>
+    <ul class="refs">
+      <li><a href="https://doi.org/10.1145/3805805">Evaluating Digital Twin Visualizations for Safety and Trust in Robot-Assisted Dressing</a>, 2026</li>
+    </ul>
+  </div>
+</section>
+<section class="theme theme-video flip" id="surgical-vr">
+  <figure>
+    <div class="clip">
+  <video muted loop playsinline autoplay preload="metadata" poster="/assets/img/vr-peg-transfer.jpg" width="960" height="576" aria-label="Simulated surgical instruments moving rings between pegs in virtual reality">
+    <source src="/assets/video/vr-peg-transfer.mp4" type="video/mp4">
+  </video>
+  <button class="clip-btn" type="button" data-pause="Pause video" data-play="Play video" aria-label="Pause video"><span aria-hidden="true"></span></button>
+</div>
+    <figcaption>Peg transfer, a standard training task, in our simulator.</figcaption>
+  </figure>
+  <div class="theme-t">
+    <h2>Virtual reality for robotic surgery training</h2>
+    <p>Training consoles for surgical robots are scarce. We built a digital twin of the da Vinci Research Kit that a trainee drives from a Meta Quest 3. We work on it with robotic urologists at Çukurova University and Antalya Training and Research Hospital.</p>
+  </div>
+</section>
+<section class="theme theme-image" id="inclusive-vr">
+  <figure>
+    <img src="/assets/img/vr-autism.jpg" alt="Virtual reality scene with blue cards labelled butterfly, cocoon, caterpillar and egg" width="1200" height="630" loading="lazy">
+    <figcaption>Putting the life cycle of a butterfly in order.</figcaption>
+  </figure>
+  <div class="theme-t">
+    <h2>Virtual reality for inclusive education</h2>
+    <p>In the Erasmus+ project EmpowerAble we wrote five Meta Quest 3 applications in which children with autism learn school subjects while they move. The applications are on the Meta Store and were piloted by the partners.</p>
+    <ul class="refs">
+      <li><a href="/projects/#vr4autism">EmpowerAble: supporting children with autism through physical education</a></li>
+    </ul>
+  </div>
+</section>
+</div>
+
+<section class="grey">
+  <div class="wrap">
+    <div class="sec-head"><h2>Selected publications</h2><a href="/publications/">All publications</a></div>
+    <ul class="pubs two">
+<li class="pub pub-t">
+  <div class="thumb"><div class="thumb-code" aria-hidden="true"><b></b><b class="r"></b><b></b><b class="r s"></b><b class="s"></b></div></div>
+  <div>
+    <h3><a href="https://doi.org/10.1109/ACCESS.2026.3763808">Evaluating the Code Security of Open-Weight LLM-Generated Industrial Robot Programs</a></h3>
+    <p class="by"><strong>Y. E. Cogurcu</strong>, A. Akbarzadeh, G. Spathoulas</p>
+    <p class="venue">IEEE Access, 2026</p>
+    <p class="plinks"><a href="https://doi.org/10.1109/ACCESS.2026.3763808">doi:10.1109/ACCESS.2026.3763808</a> <a href="https://github.com/dryuemco/industrial_robot_security">Source code</a></p>
+  </div>
+</li><li class="pub pub-t">
+  <div class="thumb"><img src="/assets/img/assistive-twin.jpg" alt="" loading="lazy" width="300" height="190"></div>
+  <div>
+    <h3><a href="https://doi.org/10.1145/3805805">Evaluating Digital Twin Visualizations for Safety and Trust in Robot-Assisted Dressing</a></h3>
+    <p class="by"><strong>Y. E. Cogurcu</strong>, M. Bartolomei, B. James, J. Law, J. A. Douthwaite, Y. Rafiq, L. Mihaylova, S. Dogramadzi</p>
+    <p class="venue">ACM Transactions on Human-Robot Interaction, 2026</p>
+    <p class="plinks"><a href="https://doi.org/10.1145/3805805">doi:10.1145/3805805</a></p>
+  </div>
+</li><li class="pub pub-t">
+  <div class="thumb"><img src="/assets/img/zone-cylinders.jpg" alt="" loading="lazy" width="300" height="190"></div>
+  <div>
+    <h3><a href="https://doi.org/10.3390/computers12040075">A Comparative Study of Safety Zone Visualisations for Virtual and Physical Robot Arms Using Augmented Reality</a></h3>
+    <p class="by"><strong>Y. E. Cogurcu</strong>, J. A. Douthwaite, S. Maddock</p>
+    <p class="venue">Computers 12(4), 75, 2023</p>
+    <p class="plinks"><a href="https://doi.org/10.3390/computers12040075">doi:10.3390/computers12040075</a></p>
+  </div>
+</li><li class="pub pub-t">
+  <div class="thumb"><img src="/assets/img/zone-box-large.jpg" alt="" loading="lazy" width="300" height="190"></div>
+  <div>
+    <h3><a href="https://doi.org/10.2312/cgvc.20221177">Augmented Reality for Safety Zones in Human-Robot Collaboration</a></h3>
+    <p class="by"><strong>Y. E. Cogurcu</strong>, J. A. Douthwaite, S. Maddock</p>
+    <p class="venue">Computer Graphics and Visual Computing (CGVC 2022), 87-92, 2022</p>
+<p class="award">Rob Fletcher Prize, Best Student Application Paper</p>    <p class="plinks"><a href="https://doi.org/10.2312/cgvc.20221177">doi:10.2312/cgvc.20221177</a> <a href="https://eprints.whiterose.ac.uk/190001/1/YunusCogurcuCGVC2022.pdf">PDF</a></p>
+  </div>
+</li>    </ul>
+  </div>
+</section>
+
+<section class="wrap duo">
+  <div class="leadbox">
+    <h2>Lab lead</h2>
+    <div class="who">
+      <img src="/assets/img/yunus-emre-cogurcu.jpg" alt="Dr Yunus Emre Çogurcu" width="200" height="200" loading="lazy">
+      <p><b>Dr Yunus Emre Çogurcu</b><br>Lecturer in Computer Engineering, head of the lab</p>
+    </div>
+    <p>Yunus works on augmented and virtual reality for people who share a space with robots. He did his PhD at the University of Sheffield with Steve Maddock and worked there on digital twins for robot safety before he joined Çukurova University in 2024.</p>
+    <p><a href="/people/">Full profile and CV</a></p>
+    <h2 class="fp">Funding and partners</h2>
+    <p>Our projects are funded by Horizon Europe (ENFIELD), Erasmus+ and the Scientific Research Projects unit of Çukurova University. We work with the University of Sheffield and its Advanced Manufacturing Research Centre (AMRC), NTNU in Gjøvik, Antalya Training and Research Hospital, and the EmpowerAble partners in Lithuania, Latvia and North Macedonia.</p>
+  </div>
+  <div>
+    <h2>News</h2>
+    <ol class="news">
+      <li><span>December 2026</span><p><a href="https://doi.org/10.1109/ACCESS.2026.3763808">Our paper with NTNU on the code security of LLM-generated robot programs is out in IEEE Access.</a></p></li>
+      <li><span>November 2026</span><p><a href="https://arxiv.org/abs/2609.28838">A paper on online reinforcement learning for vision-language-action policies is presented at a CoRL 2026 workshop in Austin.</a></p></li>
+      <li><span>November 2026</span><p><a href="https://www.cost.eu/actions/CA25117/">Yunus Emre Çogurcu joins the COST Action VirTUE on virtual worlds, in working groups 2 and 5.</a></p></li>
+      <li><span>TEKNOFEST 2026</span><p>The Robotaksi team we advise finishes second with its self-driving passenger car.</p></li>
+      <li><span>June 2026</span><p>Yunus Emre Çogurcu starts a research visit at NTNU in Gjøvik, Norway, within the Horizon Europe project ENFIELD.</p></li>
+      <li><span>April 2026</span><p><a href="https://doi.org/10.1145/3805805">Our study of digital twins in robot-assisted dressing appears in ACM Transactions on Human-Robot Interaction.</a></p></li>
+      <li><span>March 2026</span><p>A 30-month project on robot arms coordinated by language models begins, with the University of Sheffield AMRC.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="blue">
+  <div class="wrap join">
+    <h2>Joining the lab</h2>
+    <div><p>We welcome master&#39;s and PhD candidates who want to work on AR and VR, robot safety, digital twins or robot learning. Write to us with the topic you have in mind and a link to something you have built or written.</p><p>Undergraduates can join through graduation projects, internships and TÜBİTAK 2209 projects.</p>    <p><a href="mailto:ycogurcu@cu.edu.tr">ycogurcu@cu.edu.tr</a></p></div>
+  </div>
+</section>
+</main>
+<footer>
+  <div class="wrap foot">
+    <p><b>Hybrid Reality and Robotics Research Lab</b><br>Department of Computer Engineering, Faculty of Engineering, Çukurova University, Balcalı, 01330 Sarıçam, Adana, Türkiye</p>
+    <p><a href="mailto:ycogurcu@cu.edu.tr">ycogurcu@cu.edu.tr</a><br><a href="https://github.com/dryuemco">GitHub</a> <a href="https://scholar.google.com/citations?hl=en&amp;user=AQ-GB0oAAAAJ">Google Scholar</a></p>
+  </div>
+</footer>
+</body>
+</html>

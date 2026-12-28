@@ -1,0 +1,36 @@
+{% macro codefig(ui) -%}
+<div class="codefig" role="img" aria-label="{{ ui.code_caption }}">
+<pre><code><span class="ln"><i>1</i>def place_part():</span>
+<span class="ln bad"><i>2</i>  movej(home, a=1.2, v=0.5)</span><span class="flag">{{ ui.flag_tcp }}</span><span class="ln"><i>3</i>  movel(above_tray, a=0.5, v=0.2)</span>
+<span class="ln bad"><i>4</i>  movel(tray, a=1.2, v=0.9)</span><span class="flag">{{ ui.flag_speed }}</span><span class="ln"><i>5</i>  set_digital_out(0, False)</span>
+<span class="ln"><i>6</i>end</span></code></pre>
+</div>
+{%- endmacro %}
+
+{% macro clip(video, image, alt, size, ui) -%}
+<div class="clip">
+  <video muted loop playsinline autoplay preload="metadata" poster="/assets/img/{{ image }}" width="{{ size[0] }}" height="{{ size[1] }}" aria-label="{{ alt }}">
+    <source src="/assets/video/{{ video }}" type="video/mp4">
+  </video>
+  <button class="clip-btn" type="button" data-pause="{{ ui.pause }}" data-play="{{ ui.play }}" aria-label="{{ ui.pause }}"><span aria-hidden="true"></span></button>
+</div>
+{%- endmacro %}
+
+{% macro authors(p, me) -%}
+{% for a in p.authors %}{% if a == me %}<strong>{{ a }}</strong>{% else %}{{ a }}{% endif %}{% if not loop.last %}, {% endif %}{% endfor %}
+{%- endmacro %}
+
+{% macro pub(p, me, ui, lang, thumb=true) -%}
+<li class="pub{% if thumb %} pub-t{% endif %}">
+  {% if thumb %}
+  <div class="thumb">{% if p.image is defined and p.image == 'code' %}<div class="thumb-code" aria-hidden="true"><b></b><b class="r"></b><b></b><b class="r s"></b><b class="s"></b></div>{% elif p.image is defined %}<img src="/assets/img/{{ p.image }}" alt="" loading="lazy" width="300" height="190">{% endif %}</div>
+  {% endif %}
+  <div>
+    <h3><a href="{{ p.url }}">{{ p.title }}</a></h3>
+    <p class="by">{{ authors(p, me) }}</p>
+    <p class="venue">{{ p.venue }}, {{ p.year }}</p>
+    {% if p.award is defined %}<p class="award">{{ p.award[lang] }}</p>{% endif %}
+    <p class="plinks"><a href="{{ p.url }}">{{ p.ref }}</a>{% if p.pdf is defined %} <a href="{{ p.pdf }}">{{ ui.pdf }}</a>{% endif %}{% if p.code is defined %} <a href="{{ p.code }}">{{ ui.code }}</a>{% endif %}</p>
+  </div>
+</li>
+{%- endmacro %}

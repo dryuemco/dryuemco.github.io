@@ -1,0 +1,76 @@
+# Öğrenci adı, fotoğrafı ya da yüzü görünen video yalnızca öğrencinin yazılı izniyle eklenir.
+intro:
+  en: Work by students in the lab, in our courses and in the teams we advise.
+  tr: Laboratuvardaki, derslerimizdeki ve danışmanlığını yaptığımız takımlardaki öğrencilerin işleri.
+items:
+  - kind: {en: Competition team, tr: Yarışma takımı}
+    year: 2026
+    wide: true
+    photos:
+      - image: robotaksi-car.jpg
+        alt: {en: The team's dark blue car in front of a GÖKBEY helicopter at TEKNOFEST, tr: Takımın lacivert aracı TEKNOFEST'te GÖKBEY helikopterinin önünde}
+        caption: {en: The car next to a GÖKBEY helicopter., tr: "Araç, GÖKBEY helikopterinin yanında."}
+    title: {en: A self-driving passenger car for TEKNOFEST Robotaksi, tr: TEKNOFEST Robotaksi için otonom binek araç}
+    body:
+      en: The team took over the electric vehicle of the university's former efficiency challenge team and turned it into an autonomous car. They designed the mechanics, the drive system and the software, and raced it in the original vehicle category.
+      tr: Takım, üniversitenin eski verimlilik yarışı takımından kalan elektrikli aracı devralıp otonom bir araca dönüştürdü. Mekaniği, sürüş sistemini ve yazılımı kendileri tasarladı ve özgün araç kategorisinde yarıştı.
+    result: {en: "Second place, 2026", tr: "İkincilik, 2026"}
+  # Yalnızca herkese açık bilgiler. Skor, sıralama, veri ve yöntem yazılmaz (NCIA veri kullanım şartları).
+  - kind: {en: Competition team, tr: Yarışma takımı}
+    year: 2026
+    image: drone-tracking.svg
+    alt: {en: Drawing of scattered sensor readings joined into one track that ends at a drone, tr: Dağınık sensör ölçümlerinin bir dronda biten tek bir ize dönüştüğü çizim}
+    caption: {en: "Illustration, not challenge data.", tr: "Temsili çizim, yarışma verisi değildir."}
+    title: {en: NATO C-UAS Data Challenge, tr: NATO C-UAS Data Challenge}
+    link: https://www.ncia.nato.int/newsroom/news/nato-launches-data-challenge-to-counter-drone-threats.aspx
+    body:
+      en: Three senior students are competing in the counter-drone challenge of the NATO Communications and Information Agency (NCIA). Teams write software that combines data from several kinds of sensors to detect, track and identify drones. The winners are announced in February 2027.
+      tr: Üç son sınıf öğrencisi, NATO Haberleşme ve Bilgi Ajansı'nın (NCIA) dronlara karşı düzenlediği yarışmada yarışıyor. Takımlar, farklı türden sensörlerin verisini birleştirerek dronları tespit eden, izleyen ve tanıyan bir yazılım geliştiriyor. Kazananlar Şubat 2027'de açıklanacak.
+  - kind: {en: Undergraduate research, tr: Lisans araştırması}
+    year: 2026
+    video: vr-peg-transfer.mp4
+    image: vr-peg-transfer.jpg
+    alt: {en: Simulated surgical instruments in virtual reality, tr: Sanal gerçeklikte benzetim cerrahi aletler}
+    title: {en: Driving a surgical robot from a VR headset, tr: Cerrahi robotu VR gözlüğüyle kullanmak}
+    body:
+      en: Unity and ROS 2 are linked so that the arms of a da Vinci Research Kit can be driven from a Meta Quest 3. The simulator has peg transfer, pick and place, and suturing tasks.
+      tr: Unity ve ROS 2 birbirine bağlandı, böylece da Vinci Research Kit'in kolları Meta Quest 3 ile kullanılabiliyor. Benzetimde halka taşıma, al-bırak ve dikiş görevleri var.
+  - kind: {en: Senior project, tr: Bitirme projesi}
+    year: 2026
+    title: {en: Graduation project in HAVELSAN SUIT, tr: HAVELSAN SUIT kapsamında bitirme projesi}
+    body:
+      en: A team of four senior students works on its graduation project with HAVELSAN.
+      tr: Dört son sınıf öğrencisinden oluşan takım, bitirme projesini HAVELSAN ile yürütüyor.
+  - kind: {en: "From graduation project to paper", tr: "Bitirme projesinden makaleye"}
+    year: 2026
+    title: {en: Robots that keep learning without forgetting, tr: Unutmadan öğrenmeye devam eden robotlar}
+    body:
+      en: Work with a graduate of the department on fine-tuning a vision-language-action policy with online reinforcement learning. It was accepted at a CoRL 2026 workshop.
+      tr: Bölüm mezunumuzla, bir görü-dil-eylem politikasını çevrim içi pekiştirmeli öğrenmeyle eğitmek üzerine yaptığımız çalışma. CoRL 2026 çalıştayına kabul edildi.
+    link: https://arxiv.org/abs/2609.28838
+  - kind: {en: MSc research, tr: Yüksek lisans araştırması}
+    title: {en: Safety checks for LLM-written robot code, tr: Dil modellerinin yazdığı robot kodu için güvenlik denetimi}
+    body:
+      en: Which unsafe behaviours can be caught in a program before it runs, and which only show up on the robot?
+      tr: Hangi güvensiz davranışlar program çalışmadan yakalanabilir, hangileri ancak robotta ortaya çıkar?
+  - kind: {en: Undergraduate research, tr: Lisans araştırması}
+    title: {en: An open-source social humanoid, tr: Açık kaynak sosyal insansı robot}
+    body:
+      en: A platform for social robotics, built together with researchers at NTNU in Gjøvik.
+      tr: Sosyal robotik için, NTNU Gjøvik'teki araştırmacılarla birlikte geliştirilen bir platform.
+  - kind: {en: Undergraduate research, tr: Lisans araştırması}
+    title: {en: Talking to a robot arm, tr: Robot kolla konuşmak}
+    body:
+      en: A person can stop or redirect a moving robot arm by speaking to it.
+      tr: Kişi, hareket halindeki robot kolu konuşarak durdurabiliyor ya da yönlendirebiliyor.
+  - kind: {en: Undergraduate project, tr: Lisans projesi}
+    title: {en: Raw temperatures from a thermal camera, tr: Termal kameradan ham sıcaklık}
+    body:
+      en: An interface that reads raw temperature values from a thermal camera module on an NVIDIA Jetson, so the images can be processed on the board.
+      tr: Termal kamera modülünden ham sıcaklık değerlerini NVIDIA Jetson üzerinde okuyan bir arayüz. Böylece görüntüler kartın üzerinde işlenebiliyor.
+  - kind: {en: "Course projects, CEN451", tr: "Ders projeleri, CEN451"}
+    year: 2026
+    title: {en: Furnishing a room in augmented reality, tr: Bir odayı artırılmış gerçeklikte döşemek}
+    body:
+      en: Students wrote apps that find the floor and let the user place and remove furniture and flowers.
+      tr: Öğrenciler zemini bulan, kullanıcının mobilya ve çiçek yerleştirip kaldırabildiği uygulamalar yazdı.

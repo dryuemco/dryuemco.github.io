@@ -1,0 +1,31 @@
+{% extends "base.html" %}
+{% block content %}
+{% set pr = data.projects %}
+<div class="wrap">
+  <header class="head"><h1>{{ page.title[lang] }}</h1><p>{{ pr.intro[lang] }}</p></header>
+  {% for p in pr['items'] %}
+  <article class="row" id="{{ p.id }}">
+    <div>
+      <h2>{{ p.title[lang] }}</h2>
+      {% for para in p.body[lang] %}<p>{{ para }}</p>{% endfor %}
+      {% if p.outputs %}
+      <ul class="outs">
+        {% for o in p.outputs %}
+        <li><span>{{ ui[o.kind] }}</span> {% if o.publication is defined %}<a href="{{ pubs[o.publication].url }}">{{ pubs[o.publication].title }}</a>{% else %}<a href="{{ o.url }}">{{ o.text }}</a>{% endif %}</li>
+        {% endfor %}
+      </ul>
+      {% endif %}
+    </div>
+    <dl class="facts">
+      {% for m in p.meta %}<div><dt>{{ ui[m.label] }}</dt><dd>{{ m.value[lang] }}</dd></div>{% endfor %}
+    </dl>
+  </article>
+  {% endfor %}
+  <section class="block">
+    <h2>{{ ui.networks }}</h2>
+    <ul class="lines">
+      {% for n in pr.networks %}<li><a href="{{ n.url }}">{{ n.title }}</a><span>{{ n.body[lang] }}</span></li>{% endfor %}
+    </ul>
+  </section>
+</div>
+{% endblock %}

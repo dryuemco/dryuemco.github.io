@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="{{ lang }}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{% if page.id == "home" %}{{ site.lab_name[lang] }}{% else %}{{ page.title[lang] }} | {{ site.lab_name[lang] }}{% endif %}</title>
+<meta name="description" content="{{ data.home.lede[lang] }}">
+{% if site.noindex %}
+<meta name="robots" content="noindex, nofollow">
+{% endif %}
+{% if page.id != "404" %}
+<link rel="alternate" hreflang="en" href="{{ site.base_url }}{{ page.path.en }}">
+<link rel="alternate" hreflang="tr" href="{{ site.base_url }}{{ page.path.tr }}">
+{% endif %}
+<meta property="og:title" content="{{ site.lab_name[lang] }}">
+<meta property="og:description" content="{{ data.home.lede[lang] }}">
+<meta property="og:image" content="{{ site.base_url }}/assets/img/hero-safety-zone.jpg">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/assets/fonts/schibsted-grotesk-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/site.css">
+<script src="/assets/js/site.js" defer></script>
+</head>
+<body class="p-{{ page.id }}">
+<a class="skip" href="#main">{{ ui.skip }}</a>
+<header class="top">
+  <div class="wrap top-row">
+    <a class="mark" href="{{ site.pages[0].path[lang] }}"><b>{{ site.lab_name[lang] }}</b><span>{{ site.university[lang] }}</span></a>
+    <nav aria-label="{{ ui.nav_label }}">
+      <ul>
+        {% for p in nav %}
+        <li><a href="{{ p.path[lang] }}"{% if p.id == page.id %} aria-current="page"{% elif page.parent is defined and page.parent.id == p.id %} aria-current="true"{% endif %}>{{ p.title[lang] }}</a></li>
+        {% endfor %}
+        {% if page.id != "404" %}
+        <li class="lang"><a href="{{ page.path[other] }}" hreflang="{{ other }}" lang="{{ other }}">{{ ui.other_lang }}</a></li>
+        {% endif %}
+      </ul>
+    </nav>
+  </div>
+</header>
+<main id="main">
+{% block content %}{% endblock %}
+</main>
+<footer>
+  <div class="wrap foot">
+    <p><b>{{ site.lab_name[lang] }}</b><br>{{ site.address[lang] }}</p>
+    <p><a href="mailto:{{ site.email }}">{{ site.email }}</a><br><a href="{{ site.github }}">GitHub</a> <a href="{{ site.scholar }}">Google Scholar</a></p>
+  </div>
+</footer>
+</body>
+</html>

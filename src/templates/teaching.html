@@ -1,0 +1,21 @@
+{% extends "base.html" %}
+{% block content %}
+{% set t = data.teaching %}
+<div class="wrap">
+  <header class="head"><h1>{{ page.title[lang] }}</h1><p>{{ t.intro[lang] }}</p></header>
+  {% for level in ['undergraduate', 'graduate'] %}
+  <section class="year">
+    <h2>{{ ui[level] }}</h2>
+    <ul class="courses">
+      {% for c in t.courses if c.level == level %}
+      <li>
+        <h3><a href="{{ page.path[lang] }}{{ c.slug }}/" lang="en">{{ c.name }}</a> <small>{{ c.code }}</small></h3>
+        <p>{{ c.body[lang] }}</p>
+        {% if c.decks %}<p class="dn">{{ c.decks }} {{ ui.decks_unit }}</p>{% endif %}
+      </li>
+      {% endfor %}
+    </ul>
+  </section>
+  {% endfor %}
+</div>
+{% endblock %}

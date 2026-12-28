@@ -1,0 +1,75 @@
+# Yayınlar. Yeni bir yayın eklemek için aynı alanlarla bir kayıt ekleyin.
+# "me" yazar listesinde kalın gösterilecek addır. pdf, code, award ve image alanları isteğe bağlıdır.
+me: Y. E. Cogurcu
+items:
+  - id: access2026
+    year: 2026
+    authors: [Y. E. Cogurcu, A. Akbarzadeh, G. Spathoulas]
+    title: Evaluating the Code Security of Open-Weight LLM-Generated Industrial Robot Programs
+    venue: IEEE Access
+    url: https://doi.org/10.1109/ACCESS.2026.3763808
+    ref: doi:10.1109/ACCESS.2026.3763808
+    code: https://github.com/dryuemco/industrial_robot_security
+    image: code
+  - id: thri2026
+    year: 2026
+    authors: [Y. E. Cogurcu, M. Bartolomei, B. James, J. Law, J. A. Douthwaite, Y. Rafiq, L. Mihaylova, S. Dogramadzi]
+    title: Evaluating Digital Twin Visualizations for Safety and Trust in Robot-Assisted Dressing
+    venue: ACM Transactions on Human-Robot Interaction
+    url: https://doi.org/10.1145/3805805
+    ref: doi:10.1145/3805805
+    image: assistive-twin.jpg
+  - id: corl2026
+    year: 2026
+    authors: [M. T. Yardımcı, Y. E. Cogurcu]
+    title: Uncertainty-Gated Exploration Noise Suppresses Task Collapse in Online RL Fine-Tuning of a Flow-Matching Vision-Language-Action Policy
+    venue: CoRL 2026 Workshop on Continually Self-Improving Robots
+    url: https://arxiv.org/abs/2609.28838
+    ref: arXiv:2609.28838
+  - id: sias2024
+    year: 2024
+    authors: [N. Johnson Needle, J. A. Douthwaite, Y. E. Cogurcu, J. Law, N. Hall]
+    title: RAS Safety Framework
+    venue: Safety of Industrial Automated Systems (SIAS 2024), Tampere
+    url: https://eprints.whiterose.ac.uk/215195/
+    ref: White Rose Research Online 215195
+  - id: thesis2024
+    year: 2024
+    authors: [Y. E. Cogurcu]
+    title: Augmented Reality for Safe Human-Robot Collaboration
+    venue: PhD thesis, University of Sheffield
+    url: https://etheses.whiterose.ac.uk/id/eprint/35256/
+    ref: White Rose eTheses 35256
+  - id: computers2023
+    year: 2023
+    authors: [Y. E. Cogurcu, J. A. Douthwaite, S. Maddock]
+    title: A Comparative Study of Safety Zone Visualisations for Virtual and Physical Robot Arms Using Augmented Reality
+    venue: Computers 12(4), 75
+    url: https://doi.org/10.3390/computers12040075
+    ref: doi:10.3390/computers12040075
+    image: zone-cylinders.jpg
+  - id: hri2023
+    year: 2023
+    authors: [Y. E. Cogurcu, S. Maddock]
+    title: "Augmented Reality Safety Zone Configurations in Human-Robot Collaboration: A User Study"
+    venue: Companion of the ACM/IEEE International Conference on Human-Robot Interaction (HRI 2023), 360-363
+    url: https://doi.org/10.1145/3568294.3580106
+    ref: doi:10.1145/3568294.3580106
+  - id: cgvc2022
+    year: 2022
+    authors: [Y. E. Cogurcu, J. A. Douthwaite, S. Maddock]
+    title: Augmented Reality for Safety Zones in Human-Robot Collaboration
+    venue: Computer Graphics and Visual Computing (CGVC 2022), 87-92
+    url: https://doi.org/10.2312/cgvc.20221177
+    ref: doi:10.2312/cgvc.20221177
+    pdf: https://eprints.whiterose.ac.uk/190001/1/YunusCogurcuCGVC2022.pdf
+    award: {en: "Rob Fletcher Prize, Best Student Application Paper", tr: "Rob Fletcher Ödülü, en iyi öğrenci uygulama makalesi"}
+    image: zone-box-large.jpg
+  - id: ukras2021
+    year: 2021
+    authors: [Y. E. Cogurcu, S. Maddock]
+    title: An Augmented Reality System for Safe Human-Robot Collaboration
+    venue: "UKRAS21 Conference: Robotics at Home"
+    url: https://doi.org/10.31256/ft3ex7u
+    ref: doi:10.31256/ft3ex7u
+    pdf: https://eprints.whiterose.ac.uk/id/eprint/174782/1/Edited___UK_RAS_conference_latex_template_10_17_19_Yunus_Cogurcu.pdf

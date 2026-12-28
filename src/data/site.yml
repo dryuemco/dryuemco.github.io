@@ -1,0 +1,176 @@
+# Genel site ayarları.
+# noindex: true iken site arama motorlarına kapalıdır. Yayına hazır olunca false yapın.
+noindex: false
+base_url: https://dryuemco.github.io
+year: 2026
+
+lab_name:
+  en: Hybrid Reality and Robotics Research Lab
+  tr: Hibrit Gerçeklik ve Robotik Araştırma Laboratuvarı
+
+department:
+  en: Department of Computer Engineering, Çukurova University
+  tr: Çukurova Üniversitesi Bilgisayar Mühendisliği Bölümü
+
+university: {en: Çukurova University, tr: Çukurova Üniversitesi}
+
+address:
+  en: Department of Computer Engineering, Faculty of Engineering, Çukurova University, Balcalı, 01330 Sarıçam, Adana, Türkiye
+  tr: Çukurova Üniversitesi Mühendislik Fakültesi, Bilgisayar Mühendisliği Bölümü, Balcalı, 01330 Sarıçam/Adana
+
+email: ycogurcu@cu.edu.tr
+scholar: https://scholar.google.com/citations?hl=en&user=AQ-GB0oAAAAJ
+github: https://github.com/dryuemco
+orcid: https://orcid.org/0000-0002-9229-9657
+linkedin: https://www.linkedin.com/in/yunus-emre-cogurcu
+
+# Sayfalar. "path" her dil için sayfanın adresidir.
+pages:
+  - id: home
+    template: home.html
+    path: {en: /, tr: /tr/}
+    title: {en: Research, tr: Araştırma}
+    in_nav: true
+  - id: projects
+    template: projects.html
+    path: {en: /projects/, tr: /tr/projeler/}
+    title: {en: Projects, tr: Projeler}
+    in_nav: true
+  - id: publications
+    template: publications.html
+    path: {en: /publications/, tr: /tr/yayinlar/}
+    title: {en: Publications, tr: Yayınlar}
+    in_nav: true
+  - id: student-work
+    template: student_work.html
+    path: {en: /student-work/, tr: /tr/ogrenci-calismalari/}
+    title: {en: Student work, tr: Öğrenci çalışmaları}
+    in_nav: true
+  - id: teaching
+    template: teaching.html
+    path: {en: /teaching/, tr: /tr/dersler/}
+    title: {en: Teaching, tr: Dersler}
+    in_nav: true
+  - id: people
+    template: people.html
+    path: {en: /people/, tr: /tr/ekip/}
+    title: {en: People, tr: Ekip}
+    in_nav: true
+  - id: contact
+    template: contact.html
+    path: {en: /contact/, tr: /tr/iletisim/}
+    title: {en: Contact, tr: İletişim}
+    in_nav: true
+
+# Arayüzde geçen kısa metinler.
+ui:
+  en:
+    other_lang: Türkçe
+    skip: Skip to content
+    nav_label: Main
+    selected_pubs: Selected publications
+    all_pubs: All publications
+    lab_lead: Lab lead
+    full_profile: Full profile and CV
+    news: News
+    funding_partners: Funding and partners
+    role: Role
+    funding: Funding
+    period: Period
+    partners: Partners
+    outputs: Outputs
+    paper: Paper
+    code: Source code
+    archive: Preregistration and data
+    app: App on the Meta Store
+    networks: Networks
+    tools: Tools
+    result: Result
+    undergraduate: Undergraduate
+    graduate: Graduate
+    week: Week
+    part: Part
+    decks_unit: slide decks
+    undergraduate_course: undergraduate course
+    graduate_course: graduate course
+    slides_unit: slides
+    email: Email
+    office_hours: Office hours
+    address: Address
+    prospective: Joining the lab
+    education: Education
+    positions: Positions
+    awards: Awards
+    service: Academic service
+    grants: Funded projects
+    before: Before academia
+    equipment: Equipment
+    group_msc: Master's students
+    cv: Yunus Emre Çogurcu, CV
+    group_others: Graduates
+    pdf: PDF
+    award: Award
+    scholar_full: Google Scholar profile
+    pause: Pause video
+    play: Play video
+    code_caption: "Illustrative example. A checker reads the program before it reaches the arm and flags what is missing or out of range."
+    flag_tcp: "no set_tcp() before the first move"
+    flag_speed: "0.9 m/s is above the 0.25 m/s cap"
+    not_found_title: Page not found
+    not_found_body: This address does not exist on the site.
+    home_link: Go to the home page
+  tr:
+    other_lang: English
+    skip: İçeriğe geç
+    nav_label: Ana menü
+    selected_pubs: Seçilmiş yayınlar
+    all_pubs: Bütün yayınlar
+    lab_lead: Laboratuvar yürütücüsü
+    full_profile: Ayrıntılı profil ve özgeçmiş
+    news: Haberler
+    funding_partners: Destekler ve ortaklar
+    role: Görev
+    funding: Destek
+    period: Dönem
+    partners: Ortaklar
+    outputs: Çıktılar
+    paper: Makale
+    code: Kaynak kod
+    archive: Ön kayıt ve veri
+    app: Meta Store'daki uygulama
+    networks: Ağlar
+    tools: Araçlar
+    result: Sonuç
+    undergraduate: Lisans
+    graduate: Lisansüstü
+    week: Hafta
+    part: Bölüm
+    decks_unit: sunum
+    undergraduate_course: lisans dersi
+    graduate_course: lisansüstü ders
+    slides_unit: slayt
+    email: E-posta
+    office_hours: Görüşme saati
+    address: Adres
+    prospective: Laboratuvara katılmak
+    education: Eğitim
+    positions: Görevler
+    awards: Ödüller
+    service: Akademik hizmet
+    grants: Destekli projeler
+    before: Akademi öncesi
+    equipment: Donanım
+    group_msc: Yüksek lisans öğrencileri
+    cv: Yunus Emre Çogurcu, özgeçmiş
+    group_others: Mezunlar
+    pdf: PDF
+    award: Ödül
+    scholar_full: Google Scholar profili
+    pause: Videoyu durdur
+    play: Videoyu oynat
+    code_caption: "Örnek amaçlı bir program. Denetleyici, programı robota gitmeden önce okur, eksik ya da sınır dışı satırları işaretler."
+    flag_tcp: "ilk hareketten önce set_tcp() yok"
+    flag_speed: "0,9 m/s, 0,25 m/s sınırının üstünde"
+    not_found_title: Sayfa bulunamadı
+    not_found_body: Bu adres sitede yok.
+    home_link: Ana sayfaya git

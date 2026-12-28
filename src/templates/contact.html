@@ -1,0 +1,11 @@
+{% extends "base.html" %}
+{% block content %}
+{% set c = data.contact %}
+<div class="wrap">
+  <header class="head"><h1>{{ page.title[lang] }}</h1></header>
+  <section class="year"><h2>{{ ui.email }}</h2><p><a href="mailto:{{ site.email }}">{{ site.email }}</a></p></section>
+  <section class="year"><h2>{{ ui.office_hours }}</h2><p>{{ c.office_hours[lang] }}</p></section>
+  <section class="year"><h2>{{ ui.address }}</h2><p>{{ site.address[lang] }}</p></section>
+  <section class="year"><h2>{{ ui.prospective }}</h2><div>{% for para in c.prospective[lang] %}<p>{{ para }}</p>{% endfor %}</div></section>
+</div>
+{% endblock %}

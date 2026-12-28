@@ -1,0 +1,66 @@
+# Ekip "members" listesindedir. Yeni bir kişi, haberi ve onayı olduktan sonra eklenir.
+# group: msc (yüksek lisans) ya da others (mezunlar)
+lead:
+  name: {en: Dr Yunus Emre Çogurcu, tr: Öğr. Gör. Dr. Yunus Emre Çogurcu}
+  role: {en: "Lecturer in Computer Engineering, head of the lab", tr: "Bilgisayar Mühendisliği öğretim elemanı, laboratuvar yürütücüsü"}
+  photo: yunus-emre-cogurcu.jpg
+  short:
+    en: Yunus works on augmented and virtual reality for people who share a space with robots. He did his PhD at the University of Sheffield with Steve Maddock and worked there on digital twins for robot safety before he joined Çukurova University in 2024.
+    tr: Yunus, robotlarla aynı ortamı paylaşan insanlar için artırılmış ve sanal gerçeklik üzerine çalışıyor. Doktorasını Sheffield Üniversitesi'nde Steve Maddock danışmanlığında yaptı, aynı üniversitede robot güvenliği için dijital ikizler üzerine çalıştı ve 2024'te Çukurova Üniversitesi'ne katıldı.
+  bio:
+    en:
+      - Yunus Emre Çogurcu works on augmented and virtual reality, digital twins and human-robot interaction. His PhD at the University of Sheffield, supervised by Steve Maddock, showed how the safety zone of an industrial arm can be drawn in an AR headset in place of a physical cage. As a research associate at Sheffield he then connected digital twins with robot safety assurance.
+      - At Çukurova University he leads the Hybrid Reality and Robotics Research Lab. His recent work asks how a robot program written by a language model can be checked before the robot moves, and how virtual reality can train surgeons and support children with autism.
+    tr:
+      - Yunus Emre Çogurcu artırılmış ve sanal gerçeklik, dijital ikizler ve insan-robot etkileşimi üzerine çalışıyor. Sheffield Üniversitesi'nde Steve Maddock danışmanlığında yaptığı doktorada, endüstriyel bir kolun güvenlik bölgesinin fiziksel kafes yerine AR gözlüğünde nasıl gösterilebileceğini araştırdı. Ardından Sheffield'da araştırmacı olarak dijital ikizleri robot güvenliği süreçlerine bağladı.
+      - Çukurova Üniversitesi'nde Hibrit Gerçeklik ve Robotik Araştırma Laboratuvarı'nı yürütüyor. Son çalışmaları, bir dil modelinin yazdığı robot programının robot hareket etmeden nasıl denetleneceğini ve sanal gerçekliğin cerrah eğitiminde ve otizmli çocukların desteklenmesinde nasıl kullanılacağını inceliyor.
+  positions:
+    - {when: {en: "2024 to now", tr: "2024 - bugün"}, what: {en: "Lecturer, Department of Computer Engineering, Çukurova University", tr: "Öğretim elemanı, Çukurova Üniversitesi Bilgisayar Mühendisliği Bölümü"}}
+    - {when: {en: "2026", tr: "2026"}, what: {en: "Visiting researcher, Department of Information Security and Communication Technology, NTNU, Gjøvik", tr: "Misafir araştırmacı, NTNU Gjøvik, Bilgi Güvenliği ve İletişim Teknolojisi Bölümü"}}
+    - {when: {en: "2023 to 2024", tr: "2023 - 2024"}, what: {en: "Research associate, digital twins for robotics, University of Sheffield", tr: "Araştırmacı, robotik için dijital ikizler, Sheffield Üniversitesi"}}
+    - {when: {en: "2021", tr: "2021"}, what: {en: "Research assistant, CSI:Cobot project, University of Sheffield", tr: "Araştırma asistanı, CSI:Cobot projesi, Sheffield Üniversitesi"}}
+    - {when: {en: "2014 to 2016", tr: "2014 - 2016"}, what: {en: "Security software engineer, MAY Cyber Technology", tr: "Güvenlik yazılımı mühendisi, MAY Siber Teknoloji"}}
+  education:
+    - {when: "2024", what: {en: "PhD in Computer Science, University of Sheffield", tr: "Doktora, Bilgisayar Bilimi, Sheffield Üniversitesi"}}
+    - {when: "2018", what: {en: "MSc in Computer Science, University of Sheffield", tr: "Yüksek lisans, Bilgisayar Bilimi, Sheffield Üniversitesi"}}
+    - {when: "2018", what: {en: "MSc in Applied Operations Research, Gazi University", tr: "Yüksek lisans, Uygulamalı Yöneylem Araştırması, Gazi Üniversitesi"}}
+    - {when: "2014", what: {en: "BSc in Computer Engineering, Ege University", tr: "Lisans, Bilgisayar Mühendisliği, Ege Üniversitesi"}}
+  awards:
+    - {when: "2022", what: {en: "Rob Fletcher Prize, Best Student Application Paper, CGVC", tr: "Rob Fletcher Ödülü, en iyi öğrenci uygulama makalesi, CGVC"}}
+    - {when: "2015", what: {en: "YLSY scholarship of the Turkish Ministry of National Education for MSc and PhD study abroad", tr: "Millî Eğitim Bakanlığı YLSY bursu, yurt dışında yüksek lisans ve doktora"}}
+  service:
+    en:
+      - Reviewer for ACM/IEEE HRI and IEEE RO-MAN
+      - Registered expert of the European Commission
+      - Committee member, Manufacturing Robotics Challenge 2021, AMRC
+    tr:
+      - ACM/IEEE HRI ve IEEE RO-MAN hakemliği
+      - Avrupa Komisyonu kayıtlı uzmanı
+      - Manufacturing Robotics Challenge 2021 komite üyeliği, AMRC
+equipment:
+  en: [Meta Quest 3 headsets, Intel RealSense D435i depth cameras and thermal cameras, NVIDIA Jetson Orin Nano boards, Holybro X500 drones, RTX 5090 and RTX 5080 workstations, Universal Robots UR5e arm (being purchased), "ABB GoFa and KUKA robot arms, at Atölye 1886, Mersin Chamber of Commerce and Industry"]
+  tr: [Meta Quest 3 gözlükler, Intel RealSense D435i derinlik kameraları ve termal kameralar, NVIDIA Jetson Orin Nano kartlar, Holybro X500 dronlar, RTX 5090 ve RTX 5080 iş istasyonları, Universal Robots UR5e kolu (satın alma sürecinde), "ABB GoFa ve KUKA robot kolları, Mersin Ticaret ve Sanayi Odası Atölye 1886'da"]
+equipment_photo:
+  image: gofa-atolye.jpg
+  alt: {en: Two ABB GoFa robot arms on workbenches with a HoloLens 2 headset next to the nearer one, tr: "Tezgâhların üzerinde iki ABB GoFa robot kolu, öndekinin yanında bir HoloLens 2 gözlüğü"}
+  caption: {en: "The two ABB GoFa CRB 15000 arms we work with at Atölye 1886, Mersin Chamber of Commerce and Industry.", tr: "Mersin Ticaret ve Sanayi Odası'nın Atölye 1886 merkezinde çalıştığımız iki ABB GoFa CRB 15000 kolu."}
+members:
+  - group: msc
+    name: Ege Erdem
+    topic: {en: "Virtual reality. Co-developer of VR4Autism, five applications for children with autism.", tr: "Sanal gerçeklik. Otizmli çocuklar için beş uygulamadan oluşan VR4Autism'in geliştiricilerinden."}
+  - group: msc
+    name: Tofig Valiyev
+    topic: {en: Safety of robot programs written by language models., tr: Dil modellerinin yazdığı robot programlarının güvenliği.}
+  - group: others
+    name: Mehmet Turan Yardımcı
+    topic: {en: "Online reinforcement learning for vision-language-action policies.", tr: "Görü-dil-eylem politikaları için çevrim içi pekiştirmeli öğrenme."}
+    url: https://arxiv.org/abs/2609.28838
+  - group: others
+    name: Alperen Uz
+    topic: {en: "Virtual reality simulator for robotic surgery training.", tr: "Robotik cerrahi eğitimi için sanal gerçeklik benzetimi."}
+  - group: others
+    name: Berat Atmaca
+    topic: {en: Voice control of a robot arm., tr: Robot kolun sesle kontrolü.}
+  - group: others
+    name: Kemal Asadov
+    topic: {en: An open-source social humanoid robot., tr: Açık kaynak sosyal insansı robot.}

@@ -1,0 +1,91 @@
+{% extends "base.html" %}
+{% from "macros.html" import codefig, clip, pub %}
+{% block content %}
+{% set home = data.home %}{% set lead = data.people.lead %}
+<section class="hero">
+  {{ clip('hero-safety-zone.mp4', 'hero-safety-zone.jpg', home.hero_alt[lang], [1600, 900], ui) }}
+  <div class="wrap hero-in">
+    <div class="panel">
+      <h1>{{ site.lab_name[lang] }}</h1>
+      <p>{{ home.lede[lang] }}</p>
+    </div>
+  </div>
+</section>
+<p class="wrap hero-cap">{{ home.hero_caption[lang] }}</p>
+
+<div class="wrap themes">
+{% for r in home.research %}
+<section class="theme theme-{{ r.media }}{% if loop.index is odd and not loop.first %} flip{% endif %}" id="{{ r.id }}">
+  <figure>
+    {% if r.media == 'zones' %}
+    <div class="trio">
+      <img src="/assets/img/zone-box-small.jpg" alt="" width="900" height="578">
+      <img src="/assets/img/zone-box-large.jpg" alt="" width="900" height="578">
+      <img src="/assets/img/zone-sections.jpg" alt="" width="900" height="578">
+    </div>
+    {% elif r.media == 'code' %}
+    {{ codefig(ui) }}
+    {% elif r.media == 'video' %}
+    {{ clip(r.video, r.image, r.alt[lang], r.size, ui) }}
+    {% else %}
+    <img src="/assets/img/{{ r.image }}" alt="{{ r.alt[lang] }}" width="{{ r.size[0] }}" height="{{ r.size[1] }}" loading="lazy">
+    {% endif %}
+    <figcaption>{% if r.media == 'code' %}{{ ui.code_caption }}{% else %}{{ r.caption[lang] }}{% endif %}</figcaption>
+  </figure>
+  <div class="theme-t">
+    <h2>{{ r.title[lang] }}</h2>
+    <p>{{ r.body[lang] }}</p>
+    {% if r.publications or r.project is defined %}
+    <ul class="refs">
+      {% for pid in r.publications %}
+      <li><a href="{{ pubs[pid].url }}">{{ pubs[pid].title }}</a>, {{ pubs[pid].year }}</li>
+      {% endfor %}
+      {% if r.project is defined %}
+      <li><a href="{{ site.pages[1].path[lang] }}#{{ r.project }}">{{ data.projects['items'] | selectattr('id', 'equalto', r.project) | map(attribute='title') | map(attribute=lang) | first }}</a></li>
+      {% endif %}
+    </ul>
+    {% endif %}
+  </div>
+</section>
+{% endfor %}
+</div>
+
+<section class="grey">
+  <div class="wrap">
+    <div class="sec-head"><h2>{{ ui.selected_pubs }}</h2><a href="{{ site.pages[2].path[lang] }}">{{ ui.all_pubs }}</a></div>
+    <ul class="pubs two">
+      {% for pid in home.selected %}{{ pub(pubs[pid], data.publications.me, ui, lang) }}{% endfor %}
+    </ul>
+  </div>
+</section>
+
+<section class="wrap duo">
+  <div class="leadbox">
+    <h2>{{ ui.lab_lead }}</h2>
+    <div class="who">
+      <img src="/assets/img/{{ lead.photo }}" alt="{{ lead.name[lang] }}" width="200" height="200" loading="lazy">
+      <p><b>{{ lead.name[lang] }}</b><br>{{ lead.role[lang] }}</p>
+    </div>
+    <p>{{ lead.short[lang] }}</p>
+    <p><a href="{{ (site.pages | selectattr('id','equalto','people') | first).path[lang] }}">{{ ui.full_profile }}</a></p>
+    <h2 class="fp">{{ ui.funding_partners }}</h2>
+    <p>{{ home.partners[lang] }}</p>
+  </div>
+  <div>
+    <h2>{{ ui.news }}</h2>
+    <ol class="news">
+      {% for n in home.news %}
+      <li><span>{{ n.date[lang] }}</span><p>{% if n.url is defined %}<a href="{{ n.url }}">{{ n.text[lang] }}</a>{% else %}{{ n.text[lang] }}{% endif %}</p></li>
+      {% endfor %}
+    </ol>
+  </div>
+</section>
+
+<section class="blue">
+  <div class="wrap join">
+    <h2>{{ ui.prospective }}</h2>
+    <div>{% for para in data.contact.prospective[lang] %}<p>{{ para }}</p>{% endfor %}
+    <p><a href="mailto:{{ site.email }}">{{ site.email }}</a></p></div>
+  </div>
+</section>
+{% endblock %}

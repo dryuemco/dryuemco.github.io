@@ -1,0 +1,31 @@
+{% extends "base.html" %}
+{% block content %}
+{% set c = page.course %}
+<div class="wrap">
+  <header class="head">
+    <p class="up"><a href="{{ page.parent.path[lang] }}">{{ page.parent.title[lang] }}</a></p>
+    <h1 lang="en">{{ c.name }}</h1>
+    <p class="code">{{ c.code }}, {{ ui[c.level ~ '_course'] }}</p>
+    <p>{{ c.body[lang] }}</p>
+  </header>
+  {% for s in c.sections %}
+  <section class="year">
+    <h2>{{ s.title[lang] }}</h2>
+    <ul class="decks">
+      {% for i in s['items'] %}
+      {% set title = i.title if i.title is string else i.title[lang] %}
+      <li{% if s.label is not defined %} class="nolabel"{% endif %}>
+        {% if s.label is defined %}<span class="dk">{{ ui[s.label] }} {{ i.n }}</span>{% endif %}
+        {% if i.file is defined or i.url is defined %}
+        <a href="{% if i.file is defined %}/assets/slides/{{ i.file }}{% else %}{{ i.url }}{% endif %}"{% if i.title is string %} lang="en"{% endif %}>{{ title }}</a>
+        <span class="dn">{% if i.note is defined %}{{ i.note }}{% else %}{{ i.pages }} {{ ui.slides_unit }}, {% if i.file is defined %}PDF{% else %}Google Drive{% endif %}{% endif %}</span>
+        {% else %}
+        <span{% if i.title is string %} lang="en"{% endif %}>{{ title }}</span>
+        {% endif %}
+      </li>
+      {% endfor %}
+    </ul>
+  </section>
+  {% endfor %}
+</div>
+{% endblock %}

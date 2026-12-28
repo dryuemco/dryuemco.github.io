@@ -1,0 +1,28 @@
+{% extends "base.html" %}
+{% block content %}
+{% set l = data.people.lead %}
+{% macro tl(title, rows) %}
+<section class="year"><h2>{{ title }}</h2><dl class="tl">{% for r in rows %}<div><dt>{{ r.when if r.when is string else r.when[lang] }}</dt><dd>{{ r.what[lang] }}</dd></div>{% endfor %}</dl></section>
+{% endmacro %}
+<div class="wrap">
+  <header class="bio">
+    <img src="/assets/img/{{ l.photo }}" alt="{{ l.name[lang] }}" width="200" height="200">
+    <div>
+      <h1>{{ l.name[lang] }}</h1>
+      <p class="kind">{{ l.role[lang] }}</p>
+      {% for para in l.bio[lang] %}<p>{{ para }}</p>{% endfor %}
+      <p class="plinks"><a href="mailto:{{ site.email }}">{{ site.email }}</a> <a href="{{ site.scholar }}">Google Scholar</a> <a href="{{ site.orcid }}">ORCID</a> <a href="{{ site.github }}">GitHub</a> <a href="{{ site.linkedin }}">LinkedIn</a></p>
+    </div>
+  </header>
+  {% for g in ['msc', 'others'] %}
+  <section class="year"><h2>{{ ui['group_' ~ g] }}</h2><ul class="team">{% for m in data.people.members if m.group == g %}<li><h3>{% if m.url is defined %}<a href="{{ m.url }}">{{ m.name }}</a>{% else %}{{ m.name }}{% endif %}</h3><p>{{ m.topic[lang] }}</p></li>{% endfor %}</ul></section>
+  {% endfor %}
+  <section class="year"><h2>{{ ui.equipment }}</h2><div><figure class="eq"><img src="/assets/img/{{ data.people.equipment_photo.image }}" alt="{{ data.people.equipment_photo.alt[lang] }}" width="1400" height="1120" loading="lazy"><figcaption>{{ data.people.equipment_photo.caption[lang] }}</figcaption></figure><ul class="plain">{% for e in data.people.equipment[lang] %}<li>{{ e }}</li>{% endfor %}</ul></div></section>
+  <h2 class="cv">{{ ui.cv }}</h2>
+  {{ tl(ui.positions, l.positions) }}
+  {{ tl(ui.education, l.education) }}
+  {{ tl(ui.awards, l.awards) }}
+  <section class="year"><h2>{{ ui.grants }}</h2><dl class="tl">{% for p in data.projects['items'] %}<div><dt>{{ (p.meta | selectattr('label','equalto','period') | first).value[lang] }}</dt><dd><a href="{{ site.pages[1].path[lang] }}#{{ p.id }}">{{ p.title[lang] }}</a></dd></div>{% endfor %}</dl></section>
+  <section class="year"><h2>{{ ui.service }}</h2><ul class="plain">{% for s in l.service[lang] %}<li>{{ s }}</li>{% endfor %}{% for n in data.projects.networks %}<li><a href="{{ n.url }}">{{ n.title }}</a></li>{% endfor %}</ul></section>
+</div>
+{% endblock %}

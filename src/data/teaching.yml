@@ -1,0 +1,100 @@
+# Dersler. Her dersin kendi sayfası vardır: /teaching/<slug>/ ve /tr/dersler/<slug>/
+# Sunum eklemek için PDF'i assets/slides/ klasörüne koyup dersin "items" listesine bir satır ekleyin:
+#   - {n: 13, title: "Konu", file: cen315-week13.pdf, pages: 30}
+# Dosyası olmayan satır yalnızca konu başlığıyla görünür.
+# PDF'e girmeyecekler: öğrenci adı, not listesi, sınav bilgisi, kaynağı yazılmamış alıntı metin ve görsel.
+
+intro:
+  en: Courses in the Department of Computer Engineering at Çukurova University. Each course has a page with its topics and materials.
+  tr: Çukurova Üniversitesi Bilgisayar Mühendisliği Bölümü'ndeki dersler. Konular ve ders malzemeleri her dersin kendi sayfasında.
+
+courses:
+  - slug: cen315
+    code: CEN315
+    name: Introduction to Test Engineering
+    level: undergraduate
+    body:
+      en: Software testing, from unit tests to chaos engineering. In the term project, students test code they wrote themselves.
+      tr: Birim testinden kaos mühendisliğine yazılım testi. Dönem projesinde öğrenciler kendi yazdıkları kodu test eder.
+    sections:
+      - title: {en: Lecture slides, tr: Sunumlar}
+        label: week
+        items:
+          - {n: 1, title: "The role of test engineering and quality fundamentals", file: cen315-week01.pdf, pages: 25}
+          - {n: 2, title: "Unit testing, verification and validation"}
+          - {n: 3, title: "Test-driven development, mocking and automated pipelines", file: cen315-week03.pdf, pages: 35}
+          - {n: 4, title: "Coverage metrics and mutation testing", file: cen315-week04.pdf, pages: 41}
+          - {n: 5, title: "Integration testing and API testing with Postman", file: cen315-week05.pdf, pages: 38}
+          - {n: 6, title: "Graph coverage, data flow and decision tables", file: cen315-week06.pdf, pages: 33}
+          - {n: 7, title: "Model-based and property-based testing", file: cen315-week07.pdf, pages: 35}
+          - {n: 8, title: "Performance and reliability", url: "https://drive.google.com/file/d/1WU7cJwrJHPbuq7hZ4fnC7dEwUxU4Ki9P/view", pages: 42}
+          - {n: 9, title: "Pairwise and combinatorial testing", file: cen315-week09.pdf, pages: 33}
+          - {n: 10, title: "Security testing and threat modelling", file: cen315-week10.pdf, pages: 30}
+          - {n: 11, title: "Chaos engineering, resilience and model checking", file: cen315-week11.pdf, pages: 38}
+          - {n: 12, title: "CI/CD, Docker and verification in the pipeline", file: cen315-week12.pdf, pages: 37}
+  - slug: cen451
+    code: CEN451
+    name: Introduction to Mixed Reality Applications
+    level: undergraduate
+    body:
+      en: Students build augmented reality applications. The last weeks of the term cover software design for industrial problems.
+      tr: Öğrenciler artırılmış gerçeklik uygulamaları geliştirir. Dönemin son haftaları endüstriyel problemler için yazılım tasarımına ayrılır.
+    sections:
+      - title: {en: Lecture slides, tr: Sunumlar}
+        label: week
+        items:
+          - {n: 1, title: "What is mixed reality?"}
+          - {n: 2, title: "How mixed reality works", file: cen451-week02.pdf, pages: 24}
+          - {n: 3, title: "Building MR software", file: cen451-week03.pdf, pages: 24}
+          - {n: 4, title: "3D modelling and hologram design", file: cen451-week04.pdf, pages: 24}
+          - {n: 5, title: "Interaction design and user interfaces", file: cen451-week05.pdf, pages: 29}
+          - {n: 6, title: "MR application development processes", file: cen451-week06.pdf, pages: 29}
+      - title: {en: Industry track, tr: Endüstri bölümü}
+        label: part
+        items:
+          - {n: 1, title: "From client brief to software design", file: cen451-industry1.pdf, pages: 26}
+          - {n: 2, title: "From design to product", file: cen451-industry2.pdf, pages: 27}
+          - {n: 3, title: "Selling and maintaining a software product", file: cen451-industry3.pdf, pages: 28}
+  - slug: cen312
+    code: CEN312
+    name: Computer Graphics
+    level: undergraduate
+    body:
+      en: How images of 2D and 3D scenes are described, rendered and animated.
+      tr: 2B ve 3B sahnelerin nasıl tanımlandığı, görüntülendiği ve hareketlendirildiği.
+    sections:
+      - title: {en: Topics, tr: Konular}
+        label: week
+        items:
+          - {n: 1, title: {en: "Introduction", tr: "Giriş"}}
+          - {n: 2, title: {en: "2D and 3D worlds", tr: "2B ve 3B dünyalar"}}
+          - {n: 3, title: {en: "Triangles and transformations", tr: "Üçgenler ve dönüşümler"}}
+          - {n: 4, title: {en: "Texture and shading", tr: "Doku ve gölgeleme"}}
+          - {n: 5, title: {en: "Rendering algorithms", tr: "Görüntüleme algoritmaları"}}
+          - {n: 6, title: {en: "Ray tracing", tr: "Işın izleme"}}
+          - {n: 7, title: {en: "Sampling", tr: "Örnekleme"}}
+          - {n: 8, title: {en: "Computer animation", tr: "Bilgisayar animasyonu"}}
+          - {n: 9, title: {en: "Physics-based animation", tr: "Fizik tabanlı animasyon"}}
+          - {n: 10, title: {en: "Simulation in graphics", tr: "Grafikte benzetim"}}
+  - slug: ceng510
+    code: CENG510
+    name: Advanced Computer Graphics
+    level: graduate
+    body:
+      en: The course is shaped around each student's thesis. Students follow recorded lectures and review papers on their own topic.
+      tr: Ders, her öğrencinin tez konusuna göre şekillenir. Öğrenciler ders kayıtlarını izler ve kendi konularındaki makaleleri inceler.
+    sections:
+      - title: {en: Recorded lectures, tr: Ders kayıtları}
+        items:
+          - {title: "Introduction to Computer Graphics, Cem Yuksel", url: "https://www.youtube.com/watch?v=vLSphLtKQ0o&list=PLplnkTzzqsZTfYh4UbhLGpI5kGd5oW_Hh", note: "University of Utah, YouTube"}
+  - slug: ceng507
+    code: CENG507
+    name: Advanced Mixed Reality Applications
+    level: graduate
+    body:
+      en: Students read papers on mixed reality and write a referee report on each of them, as a journal or conference reviewer would.
+      tr: Öğrenciler karma gerçeklik makaleleri okur ve her biri için dergi ya da konferans hakemi gibi rapor yazar.
+    sections:
+      - title: {en: First reading, tr: İlk okuma}
+        items:
+          - {title: "What is Mixed Reality?", url: "https://doi.org/10.1145/3290605.3300767", note: "Speicher, Hall and Nebeling, CHI 2019"}

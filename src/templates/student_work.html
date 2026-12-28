@@ -1,0 +1,19 @@
+{% extends "base.html" %}
+{% from "macros.html" import clip %}
+{% block content %}
+{% set sw = data.student_work %}
+<div class="wrap">
+  <header class="head"><h1>{{ page.title[lang] }}</h1><p>{{ sw.intro[lang] }}</p></header>
+  <div class="works">
+    {% for w in sw['items'] %}
+    <article class="work{% if w.wide is defined %} wide{% if w.photos | length == 1 %} solo{% endif %}{% endif %}">
+      {% if w.video is defined %}{{ clip(w.video, w.image, w.alt[lang], [960, 576], ui) }}{% elif w.photos is defined %}<div class="pair">{% for f in w.photos %}<figure><img class="shot" src="/assets/img/{{ f.image }}" alt="{{ f.alt[lang] }}" width="1400" height="840"><figcaption>{{ f.caption[lang] }}</figcaption></figure>{% endfor %}</div>{% elif w.image is defined %}<figure class="fig"><img class="shot" src="/assets/img/{{ w.image }}" alt="{{ w.alt[lang] }}" width="960" height="576"><figcaption>{{ w.caption[lang] }}</figcaption></figure>{% endif %}
+      <p class="kind">{{ w.kind[lang] }}{% if w.year is defined %}, {{ w.year }}{% endif %}</p>
+      <h2>{% if w.link is defined %}<a href="{{ w.link }}">{{ w.title[lang] }}</a>{% else %}{{ w.title[lang] }}{% endif %}</h2>
+      <p>{{ w.body[lang] }}</p>
+      {% if w.result is defined %}<p class="award">{{ w.result[lang] }}</p>{% endif %}
+    </article>
+    {% endfor %}
+  </div>
+</div>
+{% endblock %}

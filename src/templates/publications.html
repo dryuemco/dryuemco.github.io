@@ -1,0 +1,14 @@
+{% extends "base.html" %}
+{% from "macros.html" import pub %}
+{% block content %}
+{% set pb = data.publications %}
+<div class="wrap">
+  <header class="head"><h1>{{ page.title[lang] }}</h1><p><a href="{{ site.scholar }}">{{ ui.scholar_full }}</a> <a href="{{ site.orcid }}">ORCID</a></p></header>
+  {% for year, items in pb['items'] | by_year %}
+  <section class="year">
+    <h2>{{ year }}</h2>
+    <ul class="pubs">{% for p in items %}{{ pub(p, pb.me, ui, lang) }}{% endfor %}</ul>
+  </section>
+  {% endfor %}
+</div>
+{% endblock %}

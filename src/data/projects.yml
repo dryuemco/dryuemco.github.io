@@ -1,0 +1,66 @@
+# Yalnızca desteklenmiş projeler girer. Değerlendirmedeki başvurular ve bütçeler yazılmaz.
+intro:
+  en: Funded research led by the lab or carried out with partners.
+  tr: Laboratuvarın yürüttüğü ya da ortaklarıyla yaptığı destekli araştırmalar.
+items:
+  - id: orchestration
+    title: {en: Robot arms coordinated by language models, tr: Dil modelleriyle yönetilen robot kolları}
+    meta:
+      - {label: funding, value: {en: "Çukurova University Scientific Research Projects, Research Universities Support Programme (FBA-2026-18563)", tr: "Çukurova Üniversitesi BAP, Araştırma Üniversiteleri Destek Programı (FBA-2026-18563)"}}
+      - {label: period, value: {en: "March 2026, 30 months", tr: "Mart 2026, 30 ay"}}
+      - {label: role, value: {en: Principal investigator, tr: Yürütücü}}
+      - {label: partners, value: {en: University of Sheffield AMRC, tr: Sheffield Üniversitesi AMRC}}
+    body:
+      en:
+        - A language model splits a task between robot arms and watches the condition of the machines while they work. The safety limits of ISO 10218 and ISO/TS 15066 are built into the system, and it will be tested on several robots and in a digital twin.
+      tr:
+        - Bir dil modeli görevi robot kolları arasında paylaştırır ve çalışma sırasında makinelerin durumunu izler. ISO 10218 ve ISO/TS 15066 sınırları sistemin içindedir. Sistem birden fazla robotta ve bir dijital ikizde denenecek.
+    outputs: []
+  - id: wildfire
+    title: {en: Thermal digital twins and drone swarms for early wildfire detection, tr: Orman yangınlarının erken tespiti için termal dijital ikiz ve sürü İHA}
+    meta:
+      - {label: funding, value: {en: "Çukurova University Scientific Research Projects, Career Starter Programme (FKB-2025-17608)", tr: "Çukurova Üniversitesi BAP, Kariyer Başlangıç Destek Projesi (FKB-2025-17608)"}}
+      - {label: period, value: {en: "August 2025 to August 2027", tr: "Ağustos 2025 - Ağustos 2027"}}
+      - {label: role, value: {en: Principal investigator, tr: Yürütücü}}
+    body:
+      en:
+        - The project joins satellite and drone thermal images in a 3D model of the terrain so that unusual heat can be noticed before a fire spreads.
+      tr:
+        - Proje, uydu ve İHA termal görüntülerini arazinin 3B modelinde birleştirir. Amaç, olağan dışı ısınmayı yangın yayılmadan fark etmektir.
+    outputs:
+      - {kind: code, url: "https://github.com/dryuemco/thermal-twin", text: github.com/dryuemco/thermal-twin}
+  - id: fact
+    title: {en: Adversarial testing of LLM-generated robot code (FACT), tr: Dil modellerinin ürettiği robot kodunun saldırgan testi (FACT)}
+    meta:
+      - {label: funding, value: {en: "Horizon Europe, ENFIELD exchange scheme (grant agreement 101120657)", tr: "Horizon Europe, ENFIELD değişim programı (hibe sözleşmesi 101120657)"}}
+      - {label: period, value: {en: "2026", tr: "2026"}}
+      - {label: role, value: {en: Visiting researcher, tr: Misafir araştırmacı}}
+      - {label: partners, value: {en: "NTNU, Gjøvik", tr: "NTNU, Gjøvik"}}
+    body:
+      en:
+        - We attacked and measured robot programs written by open-weight language models, then built a static checker that reads a program before it reaches the robot. The work was hosted by Georgios Spathoulas at NTNU.
+      tr:
+        - Açık ağırlıklı dil modellerinin yazdığı robot programlarını saldırı senaryolarıyla sınadık ve programı robota ulaşmadan önce okuyan bir statik denetleyici geliştirdik. Çalışmaya NTNU'da Georgios Spathoulas ev sahipliği yaptı.
+    outputs:
+      - {kind: paper, publication: access2026}
+      - {kind: code, url: "https://github.com/dryuemco/industrial_robot_security", text: github.com/dryuemco/industrial_robot_security}
+      - {kind: archive, url: "https://doi.org/10.17605/OSF.IO/VE5M2", text: "doi:10.17605/OSF.IO/VE5M2"}
+  - id: vr4autism
+    title: {en: "EmpowerAble: supporting children with autism through physical education", tr: "EmpowerAble: otizmli çocukları beden eğitimiyle desteklemek"}
+    meta:
+      - {label: funding, value: {en: Erasmus+ KA220-SCH, tr: Erasmus+ KA220-SCH}}
+      - {label: period, value: {en: "2024 to 2026", tr: "2024 - 2026"}}
+      - {label: role, value: {en: Technical lead for the VR software, tr: VR yazılımının teknik sorumlusu}}
+      - {label: partners, value: {en: "Partners in Türkiye, Lithuania, Latvia and North Macedonia", tr: "Türkiye, Litvanya, Letonya ve Kuzey Makedonya'dan ortaklar"}}
+    body:
+      en:
+        - Five virtual reality applications, published as VR4Autism, in which children practise school subjects and movement together.
+      tr:
+        - Çocukların okul konularını ve hareketi birlikte çalıştığı, VR4Autism adıyla yayımlanan beş sanal gerçeklik uygulaması.
+    outputs:
+      - {kind: app, url: "https://www.meta.com/tr-tr/experiences/vr4autism/25585047331108051/", text: VR4Autism}
+networks:
+  - {title: "COST Action CA25117, Virtual Worlds: Technology, Unity and Ethics (VirTUE)", body: {en: "Working groups 2 and 5, since November 2026", tr: "2. ve 5. çalışma grupları, Kasım 2026'dan beri"}, url: "https://www.cost.eu/actions/CA25117/"}
+  - {title: "COST Action CA23135, Augmented Reality in Forestry (ARiF)", body: {en: Working group 3, tr: 3. çalışma grubu}, url: "https://www.cost.eu/actions/CA23135/"}
+  - {title: "COST Action CA23141, Managing Artificial Intelligence in Archaeology (MAIA)", body: {en: Working group 2, tr: 2. çalışma grubu}, url: "https://www.cost.eu/actions/CA23141/"}
+  - {title: "EuroXR", body: {en: Individual member, tr: Bireysel üye}, url: "https://www.euroxr.org/"}
