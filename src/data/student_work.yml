@@ -37,6 +37,9 @@ items:
       tr: Unity ve ROS 2 birbirine bağlandı, böylece da Vinci Research Kit'in kolları Meta Quest 3 ile kullanılabiliyor. Benzetimde halka taşıma, al-bırak ve dikiş görevleri var.
   - kind: {en: Senior project, tr: Bitirme projesi}
     year: 2026
+    image: drone-ground-station.svg
+    alt: {en: Drawing of three drones sending short messages to one map on a ground station screen, tr: Üç dronun yer istasyonundaki tek bir haritaya kısa mesajlar gönderdiği çizim}
+    caption: {en: Illustration., tr: Temsili çizim.}
     title: {en: Graduation project in HAVELSAN SUIT, tr: HAVELSAN SUIT kapsamında bitirme projesi}
     body:
       en: A team of four senior students works on its graduation project with HAVELSAN.

@@ -1,6 +1,10 @@
 # Yayınlar. Yeni bir yayın eklemek için aynı alanlarla bir kayıt ekleyin.
 # "me" yazar listesinde kalın gösterilecek addır. pdf, code, award ve image alanları isteğe bağlıdır.
 me: Y. E. Cogurcu
+# pub-*.jpg içindeki 3B sahneler makalelerden alınmadı, bu site için üretildi (Blender; UR10e ve Panda modelleri MuJoCo Menagerie'den).
+image_note:
+  en: "The four 3D scenes (IEEE Access, CoRL, SIAS and UKRAS) are illustrations made for this site. The other images come from our own recordings and papers."
+  tr: "Dört 3B sahne (IEEE Access, CoRL, SIAS ve UKRAS) bu site için hazırlanmış temsili çizimlerdir. Diğer görseller kendi kayıtlarımızdan ve makalelerimizdendir."
 items:
   - id: access2026
     year: 2026
@@ -10,7 +14,7 @@ items:
     url: https://doi.org/10.1109/ACCESS.2026.3763808
     ref: doi:10.1109/ACCESS.2026.3763808
     code: https://github.com/dryuemco/industrial_robot_security
-    image: code
+    image: pub-access2026.jpg
   - id: thri2026
     year: 2026
     authors: [Y. E. Cogurcu, M. Bartolomei, B. James, J. Law, J. A. Douthwaite, Y. Rafiq, L. Mihaylova, S. Dogramadzi]
@@ -26,6 +30,7 @@ items:
     venue: CoRL 2026 Workshop on Continually Self-Improving Robots
     url: https://arxiv.org/abs/2609.28838
     ref: arXiv:2609.28838
+    image: pub-corl2026.jpg
   - id: sias2024
     year: 2024
     authors: [N. Johnson Needle, J. A. Douthwaite, Y. E. Cogurcu, J. Law, N. Hall]
@@ -33,6 +38,7 @@ items:
     venue: Safety of Industrial Automated Systems (SIAS 2024), Tampere
     url: https://eprints.whiterose.ac.uk/215195/
     ref: White Rose Research Online 215195
+    image: pub-sias2024.jpg
   - id: thesis2024
     year: 2024
     authors: [Y. E. Cogurcu]
@@ -40,6 +46,7 @@ items:
     venue: PhD thesis, University of Sheffield
     url: https://etheses.whiterose.ac.uk/id/eprint/35256/
     ref: White Rose eTheses 35256
+    image: hero-safety-zone.jpg
   - id: computers2023
     year: 2023
     authors: [Y. E. Cogurcu, J. A. Douthwaite, S. Maddock]
@@ -55,6 +62,7 @@ items:
     venue: Companion of the ACM/IEEE International Conference on Human-Robot Interaction (HRI 2023), 360-363
     url: https://doi.org/10.1145/3568294.3580106
     ref: doi:10.1145/3568294.3580106
+    image: pub-hri2023.jpg
   - id: cgvc2022
     year: 2022
     authors: [Y. E. Cogurcu, J. A. Douthwaite, S. Maddock]
@@ -72,4 +80,5 @@ items:
     venue: "UKRAS21 Conference: Robotics at Home"
     url: https://doi.org/10.31256/ft3ex7u
     ref: doi:10.31256/ft3ex7u
+    image: pub-ukras2021.jpg
     pdf: https://eprints.whiterose.ac.uk/id/eprint/174782/1/Edited___UK_RAS_conference_latex_template_10_17_19_Yunus_Cogurcu.pdf

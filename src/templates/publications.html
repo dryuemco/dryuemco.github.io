@@ -10,5 +10,6 @@
     <ul class="pubs">{% for p in items %}{{ pub(p, pb.me, ui, lang) }}{% endfor %}</ul>
   </section>
   {% endfor %}
+  <p class="note">{{ pb.image_note[lang] }}</p>
 </div>
 {% endblock %}

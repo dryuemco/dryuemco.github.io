@@ -107,8 +107,8 @@ news:
     url: https://doi.org/10.1109/ACCESS.2026.3763808
   - date: {en: November 2026, tr: Kasım 2026}
     text:
-      en: A paper on online reinforcement learning for vision-language-action policies is presented at a CoRL 2026 workshop in Austin.
-      tr: Görü-dil-eylem politikalarının çevrim içi pekiştirmeli öğrenmesi üzerine makalemiz Austin'deki CoRL 2026 çalıştayında yer aldı.
+      en: A paper on online reinforcement learning for vision-language-action policies is accepted at a CoRL 2026 workshop.
+      tr: Görü-dil-eylem politikalarının çevrim içi pekiştirmeli öğrenmesi üzerine makalemiz CoRL 2026 çalıştayına kabul edildi.
     url: https://arxiv.org/abs/2609.28838
   - date: {en: November 2026, tr: Kasım 2026}
     text:
