@@ -92,19 +92,20 @@ research:
       tr: Standart bir eğitim görevi olan halka taşıma, benzetim ortamımızda.
     publications: []
   - id: inclusive-vr
-    media: image
-    image: vr-autism.jpg
-    size: [1200, 630]
+    media: video
+    video: vr4autism.mp4
+    image: vr4autism.jpg
+    size: [960, 576]
     alt:
-      en: Virtual reality scene with blue cards labelled butterfly, cocoon, caterpillar and egg
-      tr: Üzerinde kelebek, koza, tırtıl ve yumurta yazan mavi kartların bulunduğu sanal gerçeklik sahnesi
+      en: Five short virtual reality scenes with foxes beside a forest road, a crate of fruit, cake ingredients on a table, a stomach and cards showing a butterfly's life cycle
+      tr: Orman yolunun kenarındaki tilkiler, meyve kasası, masadaki kek malzemeleri, mide ve kelebeğin yaşam döngüsü kartlarını gösteren beş kısa sanal gerçeklik sahnesi
     title: {en: Virtual reality for inclusive education, tr: Kapsayıcı eğitim için sanal gerçeklik}
     body:
       en: In the Erasmus+ project EmpowerAble we wrote five Meta Quest 3 applications in which children with autism learn school subjects while they move. The applications are on the Meta Store and were piloted by the partners.
       tr: Erasmus+ projesi EmpowerAble'da, otizmli çocukların okul konularını hareket ederek öğrendiği beş Meta Quest 3 uygulaması yazdık. Uygulamalar Meta Store'da yayında ve ortaklar tarafından denendi.
     caption:
-      en: Putting the life cycle of a butterfly in order.
-      tr: Kelebeğin yaşam döngüsünü sıraya koyma.
+      en: Forest animals, sums, a cake recipe, the organs and the life cycle of a butterfly in VR4Autism.
+      tr: VR4Autism'den orman hayvanları, toplama işlemi, kek tarifi, organlar ve kelebeğin yaşam döngüsü.
     publications: []
     project: vr4autism
 
