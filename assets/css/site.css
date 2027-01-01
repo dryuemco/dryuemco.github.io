@@ -130,3 +130,15 @@ footer{border-top:1px solid var(--rule);color:var(--mute);font-size:.95rem}
   .trio{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.trio img:first-child{grid-column:1/-1}
   nav ul{gap:0 1.1rem}
 }
+/* Research themes in two columns on wide screens; the three-image theme keeps the full width. */
+@media(min-width:901px){
+  .themes{grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(3rem,4.5vw,4.5rem) clamp(2rem,3.5vw,3.5rem);align-items:start}
+  .theme:not(.theme-zones){grid-template-columns:minmax(0,1fr);grid-row:span 2;grid-template-rows:subgrid;row-gap:1.3rem;align-items:start}
+  .theme:not(.theme-zones) figure{order:0}
+  .theme-zones{grid-column:1/-1}
+  .theme:not(.theme-zones) figure>img,.theme .clip video{aspect-ratio:5/3;height:auto;object-fit:cover}
+  #digital-twins figure>img{object-position:50% 12%}
+  .theme .codefig{aspect-ratio:5/3;display:grid;align-content:center;padding:.8rem clamp(1.2rem,2.6vw,2.4rem)}
+  .theme .codefig code{font-size:clamp(.66rem,1.12vw,1rem);line-height:1.6}
+  .theme:not(.theme-zones) h2{margin-bottom:.6rem}
+}
