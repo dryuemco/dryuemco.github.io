@@ -26,6 +26,22 @@ research:
       en: Seen through a HoloLens 2. The real arm is on the left. Atölye 1886, Mersin Chamber of Commerce and Industry, December 2026.
       tr: HoloLens 2 gözlüğünden görünüş. Gerçek kol solda. Atölye 1886, Mersin Ticaret ve Sanayi Odası, Aralık 2026.
     publications: []
+  - id: weld-hologram
+    media: video
+    video: weld-hologram.mp4
+    image: weld-hologram.jpg
+    size: [1280, 768]
+    alt:
+      en: A hologram of a welding robot on a wooden table, with sparks and a glowing seam
+      tr: Ahşap bir masanın üstünde kaynak yapan robotun hologramı, kıvılcımlar ve kızaran dikiş
+    title: {en: A welding robot on the meeting table, tr: Toplantı masasında bir kaynak robotu}
+    body:
+      en: We are developing an augmented reality application for training in robot welding. The robot, the torch and the sparks are virtual, and the table is real. A trainee can walk around the arm and look at the seam from close up. We first tried the HoloLens 2 version of the prototype at Atölye 1886, the workshop of the Mersin Chamber of Commerce and Industry.
+      tr: Robotla kaynak eğitimi için bir artırılmış gerçeklik uygulaması geliştiriyoruz. Robot, torç ve kıvılcımlar sanal, masa gerçektir. Kursiyer kolun çevresinde dolaşabilir ve dikişe yakından bakabilir. Prototipin HoloLens 2 sürümünü ilk kez Mersin Ticaret ve Sanayi Odası'nın Atölye 1886 merkezinde denedik.
+    caption:
+      en: Seen through a HoloLens 2, December 2026.
+      tr: HoloLens 2 gözlüğünden görünüş, Aralık 2026.
+    publications: []
   - id: safety-zones
     media: zones
     title: {en: Augmented reality for safe human-robot collaboration, tr: Güvenli insan-robot iş birliği için artırılmış gerçeklik}
