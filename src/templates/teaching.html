@@ -3,15 +3,19 @@
 {% set t = data.teaching %}
 <div class="wrap">
   <header class="head"><h1>{{ page.title[lang] }}</h1><p>{{ t.intro[lang] }}</p></header>
-  {% for level in ['undergraduate', 'graduate'] %}
+  {% for term in t.terms %}
   <section class="year">
-    <h2>{{ ui[level] }}</h2>
+    <h2>{{ term.title[lang] }}</h2>
     <ul class="courses">
-      {% for c in t.courses if c.level == level %}
+      {% for c in t.courses if c.term == term.id %}
       <li>
+        {% if c.slug is defined %}
         <h3><a href="{{ page.path[lang] }}{{ c.slug }}/" lang="en">{{ c.name }}</a> <small>{{ c.code }}</small></h3>
         <p>{{ c.body[lang] }}</p>
-        {% if c.decks %}<p class="dn">{{ c.decks }} {{ ui.decks_unit }}</p>{% endif %}
+        <p class="dn">{{ ui[c.level] }}{% if c.decks %}, {{ c.decks }} {{ ui.decks_unit }}{% endif %}</p>
+        {% else %}
+        <h3 lang="en">{{ c.name }}</h3>
+        {% endif %}
       </li>
       {% endfor %}
     </ul>

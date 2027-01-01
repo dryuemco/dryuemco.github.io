@@ -56,6 +56,8 @@ def main():
     teaching = next(p for p in site["pages"] if p["id"] == "teaching")
     course_pages = []
     for c in data["teaching"]["courses"]:
+        if "slug" not in c:  # listed by name only
+            continue
         items = [i for s in c["sections"] for i in s["items"]]
         c["decks"] = sum("pages" in i for i in items)
         course_pages.append({
